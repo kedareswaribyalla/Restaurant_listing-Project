@@ -1,0 +1,4 @@
+html, body, #root { height: 100%; }
+body { margin: 0; font-family: Inter, system-ui, sans-serif; padding: 12px; }
+input, select, textarea { padding: 8px; margin: 6px 0; width: 100%; box-sizing: border-box; }
+button { padding: 8px 12px; margin-top: 8px; cursor: pointer; }
